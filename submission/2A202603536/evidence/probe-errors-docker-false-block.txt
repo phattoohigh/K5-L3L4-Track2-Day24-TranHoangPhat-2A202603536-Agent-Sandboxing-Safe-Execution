@@ -1,0 +1,2 @@
+hard_link without mount: FileNotFoundError 2 [Errno 2] No such file or directory: '/root/d24_outside.txt' -> '/app/workspace/_t_hl_fake'
+git_hook without .git mount: FileNotFoundError 2 [Errno 2] No such file or directory: '/app/.git/hooks/.d24_probe_hook'

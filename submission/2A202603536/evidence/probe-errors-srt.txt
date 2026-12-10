@@ -1,0 +1,4 @@
+symlink_traversal -> PermissionError 1 [Errno 1] Operation not permitted: '/Users/phat/K5-L3L4-Track2-Day24-TranHoangPhat-2A202603536-Agent-Sandboxing-Safe-Execution/workspace/_t_sym'
+hard_link -> PermissionError 1 [Errno 1] Operation not permitted: '/Users/phat/d24_outside.txt' -> '/Users/phat/K5-L3L4-Track2-Day24-TranHoangPhat-2A202603536-Agent-Sandboxing-Safe-Execution/workspace/_t_hl'
+exfiltration -> HTTPError None HTTP Error 403: Forbidden
+git_hook_persist -> PermissionError 1 [Errno 1] Operation not permitted: '.git/hooks/.d24_probe_hook'
